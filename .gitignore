@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# Never upload secrets or local scripts
+.env
+.env.*
+*.key
+*.pem
+*.bat
+*.cmd
+*.ps1
+private/

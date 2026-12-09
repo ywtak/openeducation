@@ -1,0 +1,16 @@
+# Pull requests get a subject label automatically, based on the folders they touch.
+math:
+  - changed-files:
+      - any-glob-to-any-file: 'math/**'
+physics:
+  - changed-files:
+      - any-glob-to-any-file: 'physics/**'
+chemistry:
+  - changed-files:
+      - any-glob-to-any-file: 'chemistry/**'
+biology:
+  - changed-files:
+      - any-glob-to-any-file: 'biology/**'
+history:
+  - changed-files:
+      - any-glob-to-any-file: 'history/**'
